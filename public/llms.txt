@@ -1,0 +1,82 @@
+# Droppurity - Smart RO Water Purifiers
+
+> Official website, interactive configurators, and serverless backend API details for Droppurity water systems.
+
+This document serves as a machine-readable entry point for LLM agents, crawler bots, and search engines. It details the system routing, data schemas, API specifications, and site components.
+
+---
+
+## 🔗 Main Project Indexes
+* **Production Domain**: [https://droppurity.in](https://droppurity.in)
+* **Custom Backend Host**: `https://api.droppurity.in`
+* **Official Sitemap**: [https://droppurity.in/sitemap.xml](https://droppurity.in/sitemap.xml)
+* **Robots Policy**: [https://droppurity.in/robots.txt](https://droppurity.in/robots.txt)
+
+---
+
+## 🗺️ Navigation & Content Sitemap
+Here are the primary routes served by the Next.js frontend application:
+
+| Route Path | Description | Access Level | Priority |
+|---|---|---|---|
+| `/` | Homepage containing main features, benefits, testimonials, and interactive app simulator. | Public | 1.00 |
+| `/buy` | Configurator for purchasing purifiers (RO+ Smart, Copper, Alkaline models). | Public | 0.95 |
+| `/about` | Company history, manufacturing standards, and contact details. | Public | 0.75 |
+| `/faq` | Detailed FAQ on installation, filters, servicing, and warranty. | Public | 0.85 |
+| `/blog` | Articles covering domestic water quality, TDS safety, and health guidelines. | Public | 0.70 |
+| `/[city]` | Dynamic regional SEO page customized for specific cities and local water parameters. | Public | 0.90 |
+| `/contact` | Lead generation forms and business phone/email directories. | Public | 0.75 |
+
+---
+
+## 🌩️ Serverless Backend API Specifications (`api.droppurity.in`)
+All dynamic actions route through Amazon API Gateway to dedicated Node.js AWS Lambda functions:
+
+### 1. Customer Authentication (`POST /auth/*`)
+* **Endpoint**: `https://api.droppurity.in/auth/otp/send`
+  * **Description**: Delivers a 6-digit login OTP to the customer via WhatsApp Cloud API.
+* **Endpoint**: `https://api.droppurity.in/auth/otp/verify`
+  * **Description**: Verifies customer OTP and issues a cryptographically signed secure JWT session token.
+* **Endpoint**: `https://api.droppurity.in/auth/google`
+  * **Description**: Handles Google OAuth login validation.
+* **Endpoint**: `https://api.droppurity.in/auth/refresh`
+  * **Description**: Rotates session tokens utilizing HTTP-only cookies.
+
+### 2. Product Catalog (`/catalog`)
+* **Endpoint**: `GET https://api.droppurity.in/catalog`
+  * **Description**: Returns all purifier models, current discount percentages, and tenure rates.
+* **Endpoint**: `POST https://api.droppurity.in/catalog`
+  * **Description**: Updates product schemas (secured by administrator authorization tokens).
+
+### 3. Payment Processing (`/order` & `/verify`)
+* **Endpoint**: `POST https://api.droppurity.in/order`
+  * **Description**: Creates payment intents inside Razorpay or Cashfree gateways.
+* **Endpoint**: `POST https://api.droppurity.in/verify`
+  * **Description**: Cryptographically verifies transaction signatures before completing the checkout process.
+
+### 4. Telemetry Gateways (`POST /device/sync`)
+* **Endpoint**: `POST https://api.droppurity.in/device/sync`
+  * **Description**: Enters and updates real-time ESP32 kitchen telemetry data (pH value, TDS levels, filter status) into the database.
+
+---
+
+## 🗄️ Single-Table Database Schema (`droppurity-orders` on DynamoDB)
+Data is organized under a single-table index pattern mapping these primary keys:
+
+* **User Data**:
+  * `PK`: `USER#<userId>`
+  * Fields: `name`, `phone`, `email`, `createdAt`.
+* **Purchase Orders**:
+  * `PK`: `ORDER#<orderId>`
+  * Fields: `userId`, `purifierType`, `price`, `paymentStatus`, `gateway`.
+* **IoT Telemetry Status**:
+  * `PK`: `DEVICE#<deviceId>`
+  * Fields: `tdsLevel`, `phBalance`, `filterPercent`, `lastHeartbeat`.
+
+---
+
+## 🤖 Structured Schema Markup (JSON-LD)
+Pages implement the following schema declarations:
+1. **Organization & Local Business**: Declares contact number (`+91-79797-84087`), location details, areas served, and social links.
+2. **Product & Offers**: Maps real-time price ranges for the **Droppurity RO+**, **Copper**, and **Alkaline** purifier systems.
+3. **WebSite potentialAction**: Declares standard search queries indexing targets.

@@ -1,0 +1,6070 @@
+[
+  {
+    "flags": {
+      "M": {
+        "enableSmartRecommendation": {
+          "BOOL": true
+        },
+        "enableChampagneGold": {
+          "BOOL": true
+        },
+        "enableWarrantyUpsell": {
+          "BOOL": true
+        },
+        "enableEmi": {
+          "BOOL": true
+        }
+      }
+    },
+    "productFamily": {
+      "S": "water-purifier"
+    },
+    "rules": {
+      "L": [
+        {
+          "M": {
+            "if": {
+              "M": {
+                "modelId": {
+                  "S": "g1"
+                }
+              }
+            },
+            "allowedColors": {
+              "L": [
+                {
+                  "S": "midnight-black"
+                },
+                {
+                  "S": "arctic-white"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "offers": {
+      "L": [
+        {
+          "M": {
+            "endDate": {
+              "S": "2026-06-30T23:59:59Z"
+            },
+            "description": {
+              "S": "Zero interest EMI on all credit cards"
+            },
+            "active": {
+              "BOOL": true
+            },
+            "id": {
+              "S": "emi-june"
+            },
+            "title": {
+              "S": "No Cost EMI"
+            },
+            "priority": {
+              "N": "1"
+            },
+            "conditions": {
+              "M": {
+                "region": {
+                  "L": [
+                    {
+                      "S": "jharkhand"
+                    }
+                  ]
+                },
+                "paymentPlan": {
+                  "L": [
+                    {
+                      "S": "12m"
+                    }
+                  ]
+                }
+              }
+            },
+            "startDate": {
+              "S": "2026-06-01T00:00:00Z"
+            }
+          }
+        }
+      ]
+    },
+    "orderId": {
+      "S": "global-catalog"
+    },
+    "variants": {
+      "L": [
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G1-BASIC-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G1-BAS-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "599"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "999"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "6999"
+                    },
+                    "mrp": {
+                      "N": "14999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G1-BASIC-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G1-BAS-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "724"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1213"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8498"
+                    },
+                    "mrp": {
+                      "N": "16498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G1-BASIC-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G1-BAS-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "599"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "999"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "6999"
+                    },
+                    "mrp": {
+                      "N": "14999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G1-BASIC-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G1-BAS-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "724"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1213"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8498"
+                    },
+                    "mrp": {
+                      "N": "16498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G1-PRO-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G1-PRO-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "799"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1299"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8999"
+                    },
+                    "mrp": {
+                      "N": "17999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G1-PRO-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G1-PRO-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "924"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1513"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10498"
+                    },
+                    "mrp": {
+                      "N": "19498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G1-PRO-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G1-PRO-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "799"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1299"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8999"
+                    },
+                    "mrp": {
+                      "N": "17999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G1-PRO-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G1-PRO-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "924"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1513"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10498"
+                    },
+                    "mrp": {
+                      "N": "19498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G2-BASIC-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "799"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1299"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8999"
+                    },
+                    "mrp": {
+                      "N": "18999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G2-BASIC-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "924"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1513"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10498"
+                    },
+                    "mrp": {
+                      "N": "20498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G2-BASIC-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "799"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1299"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8999"
+                    },
+                    "mrp": {
+                      "N": "18999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G2-BASIC-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "924"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1513"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10498"
+                    },
+                    "mrp": {
+                      "N": "20498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G2-BASIC-CHAMPAGNEGOLD-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-GLD-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "882"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1442"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "9998"
+                    },
+                    "mrp": {
+                      "N": "19998"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G2-BASIC-CHAMPAGNEGOLD-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-GLD-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1007"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1656"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "11497"
+                    },
+                    "mrp": {
+                      "N": "21497"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G2-PRO-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "899"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1499"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10999"
+                    },
+                    "mrp": {
+                      "N": "21999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G2-PRO-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1024"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1713"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "12498"
+                    },
+                    "mrp": {
+                      "N": "23498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G2-PRO-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "899"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1499"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10999"
+                    },
+                    "mrp": {
+                      "N": "21999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G2-PRO-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1024"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1713"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "12498"
+                    },
+                    "mrp": {
+                      "N": "23498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G2-PRO-CHAMPAGNEGOLD-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-GLD-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "982"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1642"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "11998"
+                    },
+                    "mrp": {
+                      "N": "22998"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G2-PRO-CHAMPAGNEGOLD-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-GLD-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1107"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1856"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "13497"
+                    },
+                    "mrp": {
+                      "N": "24497"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G3-BASIC-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "899"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1499"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "11999"
+                    },
+                    "mrp": {
+                      "N": "24999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G3-BASIC-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1024"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1713"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "13498"
+                    },
+                    "mrp": {
+                      "N": "26498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G3-BASIC-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "899"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1499"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "11999"
+                    },
+                    "mrp": {
+                      "N": "24999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G3-BASIC-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1024"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1713"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "13498"
+                    },
+                    "mrp": {
+                      "N": "26498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G3-BASIC-CHAMPAGNEGOLD-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-GLD-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "982"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1642"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "12998"
+                    },
+                    "mrp": {
+                      "N": "25998"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G3-BASIC-CHAMPAGNEGOLD-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-GLD-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1107"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1856"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "14497"
+                    },
+                    "mrp": {
+                      "N": "27497"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G3-PRO-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "999"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1699"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "13999"
+                    },
+                    "mrp": {
+                      "N": "27999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G3-PRO-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1124"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1913"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "15498"
+                    },
+                    "mrp": {
+                      "N": "29498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G3-PRO-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "999"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1699"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "13999"
+                    },
+                    "mrp": {
+                      "N": "27999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G3-PRO-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1124"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1913"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "15498"
+                    },
+                    "mrp": {
+                      "N": "29498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G3-PRO-CHAMPAGNEGOLD-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-GLD-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1082"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1842"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "14998"
+                    },
+                    "mrp": {
+                      "N": "28998"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G3-PRO-CHAMPAGNEGOLD-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-GLD-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1207"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "2056"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "16497"
+                    },
+                    "mrp": {
+                      "N": "30497"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        }
+      ]
+    },
+    "status": {
+      "S": "live"
+    },
+    "paymentPlans": {
+      "L": [
+        {
+          "M": {
+            "name": {
+              "S": "Full Payment"
+            },
+            "id": {
+              "S": "full"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "7-Month EMI"
+            },
+            "id": {
+              "S": "7m"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "12-Month EMI"
+            },
+            "id": {
+              "S": "12m"
+            }
+          }
+        }
+      ]
+    },
+    "brand": {
+      "S": "droppurity"
+    },
+    "versions": {
+      "L": [
+        {
+          "M": {
+            "name": {
+              "S": "Basic"
+            },
+            "description": {
+              "S": "Essential purification features."
+            },
+            "features": {
+              "L": [
+                {
+                  "S": "RO Filtration"
+                },
+                {
+                  "S": "UV Sterilization"
+                },
+                {
+                  "S": "UF Filtration"
+                },
+                {
+                  "S": "Mineral Enrichment"
+                }
+              ]
+            },
+            "id": {
+              "S": "basic"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "Pro"
+            },
+            "description": {
+              "S": "Enhanced purification and smart functionality."
+            },
+            "features": {
+              "L": [
+                {
+                  "S": "RO Filtration"
+                },
+                {
+                  "S": "UV Sterilization"
+                },
+                {
+                  "S": "UF Filtration"
+                },
+                {
+                  "S": "Mineral Enrichment"
+                },
+                {
+                  "S": "Alkaline Enhancement"
+                },
+                {
+                  "S": "Copper Enrichment"
+                },
+                {
+                  "S": "Taste Enhancement"
+                },
+                {
+                  "S": "IoT Connectivity"
+                },
+                {
+                  "S": "Mobile App Integration"
+                },
+                {
+                  "S": "One-Touch Cleaning"
+                }
+              ]
+            },
+            "id": {
+              "S": "pro"
+            }
+          }
+        }
+      ]
+    },
+    "active": {
+      "BOOL": true
+    },
+    "colors": {
+      "L": [
+        {
+          "M": {
+            "name": {
+              "S": "Midnight Black"
+            },
+            "id": {
+              "S": "midnight-black"
+            },
+            "premium": {
+              "N": "0"
+            },
+            "colorHex": {
+              "S": "#121212"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "Arctic White"
+            },
+            "id": {
+              "S": "arctic-white"
+            },
+            "premium": {
+              "N": "0"
+            },
+            "colorHex": {
+              "S": "#FAFAFA"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "Champagne Gold"
+            },
+            "id": {
+              "S": "champagne-gold"
+            },
+            "premium": {
+              "N": "999"
+            },
+            "colorHex": {
+              "S": "#E6C17A"
+            }
+          }
+        }
+      ]
+    },
+    "experiments": {
+      "M": {
+        "stickyCheckoutBarV2": {
+          "BOOL": false
+        }
+      }
+    },
+    "warranties": {
+      "L": [
+        {
+          "M": {
+            "description": {
+              "S": "2 Yrs Warranty Included"
+            },
+            "id": {
+              "S": "2y"
+            },
+            "displayName": {
+              "S": "2 Years Care"
+            },
+            "price": {
+              "N": "0"
+            }
+          }
+        },
+        {
+          "M": {
+            "description": {
+              "S": "3 Yrs Warranty (+₹1,499)"
+            },
+            "id": {
+              "S": "3y"
+            },
+            "displayName": {
+              "S": "3 Years Care"
+            },
+            "price": {
+              "N": "1499"
+            }
+          }
+        }
+      ]
+    },
+    "recommendationRules": {
+      "L": [
+        {
+          "M": {
+            "answers": {
+              "M": {
+                "tasteEnhancement": {
+                  "BOOL": true
+                },
+                "smartConnectivity": {
+                  "BOOL": true
+                }
+              }
+            },
+            "recommend": {
+              "S": "pro"
+            }
+          }
+        },
+        {
+          "M": {
+            "answers": {
+              "M": {
+                "tasteEnhancement": {
+                  "BOOL": false
+                },
+                "smartConnectivity": {
+                  "BOOL": false
+                }
+              }
+            },
+            "recommend": {
+              "S": "basic"
+            }
+          }
+        }
+      ]
+    },
+    "updatedAt": {
+      "S": "2026-06-04T17:34:17.271Z"
+    },
+    "models": {
+      "L": [
+        {
+          "M": {
+            "name": {
+              "S": "Droppurity G1"
+            },
+            "designDescriptor": {
+              "S": "Essential Design"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "id": {
+              "S": "g1"
+            },
+            "accentColor": {
+              "S": "blue"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "Droppurity G2"
+            },
+            "designDescriptor": {
+              "S": "Signature Design"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "id": {
+              "S": "g2"
+            },
+            "accentColor": {
+              "S": "copper"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "Droppurity G3"
+            },
+            "designDescriptor": {
+              "S": "Prestige Design"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "id": {
+              "S": "g3"
+            },
+            "accentColor": {
+              "S": "teal"
+            }
+          }
+        }
+      ]
+    },
+    "catalogVersion": {
+      "S": "2026.06.05"
+    }
+  },
+  {
+    "flags": {
+      "M": {
+        "enableSmartRecommendation": {
+          "BOOL": true
+        },
+        "enableChampagneGold": {
+          "BOOL": true
+        },
+        "enableWarrantyUpsell": {
+          "BOOL": true
+        },
+        "enableEmi": {
+          "BOOL": true
+        }
+      }
+    },
+    "productFamily": {
+      "S": "water-purifier"
+    },
+    "rules": {
+      "L": [
+        {
+          "M": {
+            "if": {
+              "M": {
+                "modelId": {
+                  "S": "g1"
+                }
+              }
+            },
+            "allowedColors": {
+              "L": [
+                {
+                  "S": "midnight-black"
+                },
+                {
+                  "S": "arctic-white"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "offers": {
+      "L": [
+        {
+          "M": {
+            "endDate": {
+              "S": "2026-06-30T23:59:59Z"
+            },
+            "description": {
+              "S": "Zero interest EMI on all credit cards"
+            },
+            "active": {
+              "BOOL": true
+            },
+            "id": {
+              "S": "emi-june"
+            },
+            "title": {
+              "S": "No Cost EMI"
+            },
+            "priority": {
+              "N": "1"
+            },
+            "conditions": {
+              "M": {
+                "region": {
+                  "L": [
+                    {
+                      "S": "jharkhand"
+                    }
+                  ]
+                },
+                "paymentPlan": {
+                  "L": [
+                    {
+                      "S": "12m"
+                    }
+                  ]
+                }
+              }
+            },
+            "startDate": {
+              "S": "2026-06-01T00:00:00Z"
+            }
+          }
+        }
+      ]
+    },
+    "orderId": {
+      "S": "catalog-version-2026.06.05"
+    },
+    "variants": {
+      "L": [
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G1-BASIC-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G1-BAS-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "599"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "999"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "6999"
+                    },
+                    "mrp": {
+                      "N": "14999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G1-BASIC-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G1-BAS-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "724"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1213"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8498"
+                    },
+                    "mrp": {
+                      "N": "16498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G1-BASIC-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G1-BAS-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "599"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "999"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "6999"
+                    },
+                    "mrp": {
+                      "N": "14999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G1-BASIC-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G1-BAS-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "724"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1213"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8498"
+                    },
+                    "mrp": {
+                      "N": "16498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G1-PRO-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G1-PRO-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "799"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1299"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8999"
+                    },
+                    "mrp": {
+                      "N": "17999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G1-PRO-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G1-PRO-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "924"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1513"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10498"
+                    },
+                    "mrp": {
+                      "N": "19498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G1-PRO-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G1-PRO-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "799"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1299"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8999"
+                    },
+                    "mrp": {
+                      "N": "17999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g1"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G1-PRO-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G1-PRO-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "924"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1513"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10498"
+                    },
+                    "mrp": {
+                      "N": "19498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G2-BASIC-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "799"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1299"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8999"
+                    },
+                    "mrp": {
+                      "N": "18999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G2-BASIC-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "924"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1513"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10498"
+                    },
+                    "mrp": {
+                      "N": "20498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G2-BASIC-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "799"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1299"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "8999"
+                    },
+                    "mrp": {
+                      "N": "18999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G2-BASIC-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "924"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1513"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10498"
+                    },
+                    "mrp": {
+                      "N": "20498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G2-BASIC-CHAMPAGNEGOLD-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-GLD-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "882"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1442"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "9998"
+                    },
+                    "mrp": {
+                      "N": "19998"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G2-BASIC-CHAMPAGNEGOLD-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-BAS-GLD-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1007"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1656"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "11497"
+                    },
+                    "mrp": {
+                      "N": "21497"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G2-PRO-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "899"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1499"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10999"
+                    },
+                    "mrp": {
+                      "N": "21999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G2-PRO-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1024"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1713"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "12498"
+                    },
+                    "mrp": {
+                      "N": "23498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G2-PRO-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "899"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1499"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "10999"
+                    },
+                    "mrp": {
+                      "N": "21999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G2-PRO-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1024"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1713"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "12498"
+                    },
+                    "mrp": {
+                      "N": "23498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G2-PRO-CHAMPAGNEGOLD-2Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-GLD-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "982"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1642"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "11998"
+                    },
+                    "mrp": {
+                      "N": "22998"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g2"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G2-PRO-CHAMPAGNEGOLD-3Y"
+            },
+            "sku": {
+              "S": "DP-G2-PRO-GLD-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1107"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1856"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "13497"
+                    },
+                    "mrp": {
+                      "N": "24497"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G3-BASIC-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "899"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1499"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "11999"
+                    },
+                    "mrp": {
+                      "N": "24999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G3-BASIC-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1024"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1713"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "13498"
+                    },
+                    "mrp": {
+                      "N": "26498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G3-BASIC-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "899"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1499"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "11999"
+                    },
+                    "mrp": {
+                      "N": "24999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G3-BASIC-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1024"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1713"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "13498"
+                    },
+                    "mrp": {
+                      "N": "26498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G3-BASIC-CHAMPAGNEGOLD-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-GLD-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "982"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1642"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "12998"
+                    },
+                    "mrp": {
+                      "N": "25998"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "basic"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G3-BASIC-CHAMPAGNEGOLD-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-BAS-GLD-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1107"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1856"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "14497"
+                    },
+                    "mrp": {
+                      "N": "27497"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G3-PRO-MIDNIGHTBLACK-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-BLK-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "999"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1699"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "13999"
+                    },
+                    "mrp": {
+                      "N": "27999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "midnight-black"
+            },
+            "variantId": {
+              "S": "G3-PRO-MIDNIGHTBLACK-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-BLK-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1124"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1913"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "15498"
+                    },
+                    "mrp": {
+                      "N": "29498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G3-PRO-ARCTICWHITE-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-WHT-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "999"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1699"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "13999"
+                    },
+                    "mrp": {
+                      "N": "27999"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "arctic-white"
+            },
+            "variantId": {
+              "S": "G3-PRO-ARCTICWHITE-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-WHT-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1124"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1913"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "15498"
+                    },
+                    "mrp": {
+                      "N": "29498"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G3-PRO-CHAMPAGNEGOLD-2Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-GLD-2Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1082"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1842"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "14998"
+                    },
+                    "mrp": {
+                      "N": "28998"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "2y"
+            }
+          }
+        },
+        {
+          "M": {
+            "versionId": {
+              "S": "pro"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "modelId": {
+              "S": "g3"
+            },
+            "colorId": {
+              "S": "champagne-gold"
+            },
+            "variantId": {
+              "S": "G3-PRO-CHAMPAGNEGOLD-3Y"
+            },
+            "sku": {
+              "S": "DP-G3-PRO-GLD-3Y"
+            },
+            "prices": {
+              "M": {
+                "12m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "1207"
+                    }
+                  }
+                },
+                "7m": {
+                  "M": {
+                    "pricePerMonth": {
+                      "N": "2056"
+                    }
+                  }
+                },
+                "full": {
+                  "M": {
+                    "price": {
+                      "N": "16497"
+                    },
+                    "mrp": {
+                      "N": "30497"
+                    }
+                  }
+                }
+              }
+            },
+            "inventory": {
+              "M": {
+                "available": {
+                  "BOOL": true
+                },
+                "trackStock": {
+                  "BOOL": false
+                }
+              }
+            },
+            "warrantyId": {
+              "S": "3y"
+            }
+          }
+        }
+      ]
+    },
+    "status": {
+      "S": "live"
+    },
+    "paymentPlans": {
+      "L": [
+        {
+          "M": {
+            "name": {
+              "S": "Full Payment"
+            },
+            "id": {
+              "S": "full"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "7-Month EMI"
+            },
+            "id": {
+              "S": "7m"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "12-Month EMI"
+            },
+            "id": {
+              "S": "12m"
+            }
+          }
+        }
+      ]
+    },
+    "brand": {
+      "S": "droppurity"
+    },
+    "versions": {
+      "L": [
+        {
+          "M": {
+            "name": {
+              "S": "Basic"
+            },
+            "description": {
+              "S": "Essential purification features."
+            },
+            "features": {
+              "L": [
+                {
+                  "S": "RO Filtration"
+                },
+                {
+                  "S": "UV Sterilization"
+                },
+                {
+                  "S": "UF Filtration"
+                },
+                {
+                  "S": "Mineral Enrichment"
+                }
+              ]
+            },
+            "id": {
+              "S": "basic"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "Pro"
+            },
+            "description": {
+              "S": "Enhanced purification and smart functionality."
+            },
+            "features": {
+              "L": [
+                {
+                  "S": "RO Filtration"
+                },
+                {
+                  "S": "UV Sterilization"
+                },
+                {
+                  "S": "UF Filtration"
+                },
+                {
+                  "S": "Mineral Enrichment"
+                },
+                {
+                  "S": "Alkaline Enhancement"
+                },
+                {
+                  "S": "Copper Enrichment"
+                },
+                {
+                  "S": "Taste Enhancement"
+                },
+                {
+                  "S": "IoT Connectivity"
+                },
+                {
+                  "S": "Mobile App Integration"
+                },
+                {
+                  "S": "One-Touch Cleaning"
+                }
+              ]
+            },
+            "id": {
+              "S": "pro"
+            }
+          }
+        }
+      ]
+    },
+    "active": {
+      "BOOL": true
+    },
+    "colors": {
+      "L": [
+        {
+          "M": {
+            "name": {
+              "S": "Midnight Black"
+            },
+            "id": {
+              "S": "midnight-black"
+            },
+            "premium": {
+              "N": "0"
+            },
+            "colorHex": {
+              "S": "#121212"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "Arctic White"
+            },
+            "id": {
+              "S": "arctic-white"
+            },
+            "premium": {
+              "N": "0"
+            },
+            "colorHex": {
+              "S": "#FAFAFA"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "Champagne Gold"
+            },
+            "id": {
+              "S": "champagne-gold"
+            },
+            "premium": {
+              "N": "999"
+            },
+            "colorHex": {
+              "S": "#E6C17A"
+            }
+          }
+        }
+      ]
+    },
+    "experiments": {
+      "M": {
+        "stickyCheckoutBarV2": {
+          "BOOL": false
+        }
+      }
+    },
+    "warranties": {
+      "L": [
+        {
+          "M": {
+            "description": {
+              "S": "2 Yrs Warranty Included"
+            },
+            "id": {
+              "S": "2y"
+            },
+            "displayName": {
+              "S": "2 Years Care"
+            },
+            "price": {
+              "N": "0"
+            }
+          }
+        },
+        {
+          "M": {
+            "description": {
+              "S": "3 Yrs Warranty (+₹1,499)"
+            },
+            "id": {
+              "S": "3y"
+            },
+            "displayName": {
+              "S": "3 Years Care"
+            },
+            "price": {
+              "N": "1499"
+            }
+          }
+        }
+      ]
+    },
+    "recommendationRules": {
+      "L": [
+        {
+          "M": {
+            "answers": {
+              "M": {
+                "tasteEnhancement": {
+                  "BOOL": true
+                },
+                "smartConnectivity": {
+                  "BOOL": true
+                }
+              }
+            },
+            "recommend": {
+              "S": "pro"
+            }
+          }
+        },
+        {
+          "M": {
+            "answers": {
+              "M": {
+                "tasteEnhancement": {
+                  "BOOL": false
+                },
+                "smartConnectivity": {
+                  "BOOL": false
+                }
+              }
+            },
+            "recommend": {
+              "S": "basic"
+            }
+          }
+        }
+      ]
+    },
+    "updatedAt": {
+      "S": "2026-06-04T17:34:17.271Z"
+    },
+    "models": {
+      "L": [
+        {
+          "M": {
+            "name": {
+              "S": "Droppurity G1"
+            },
+            "designDescriptor": {
+              "S": "Essential Design"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/5_GEH58H3Zz.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "id": {
+              "S": "g1"
+            },
+            "accentColor": {
+              "S": "blue"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "Droppurity G2"
+            },
+            "designDescriptor": {
+              "S": "Signature Design"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/1_rDVnUL8f-.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "id": {
+              "S": "g2"
+            },
+            "accentColor": {
+              "S": "copper"
+            }
+          }
+        },
+        {
+          "M": {
+            "name": {
+              "S": "Droppurity G3"
+            },
+            "designDescriptor": {
+              "S": "Prestige Design"
+            },
+            "images": {
+              "M": {
+                "hero": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "thumbnail": {
+                  "S": "droppurity-catalog/9_8RZON6OCe.png"
+                },
+                "gallery": {
+                  "L": [
+                    {
+                      "S": "droppurity-catalog/9_8RZON6OCe.png"
+                    },
+                    {
+                      "S": "droppurity-catalog/2_side.png"
+                    }
+                  ]
+                }
+              }
+            },
+            "id": {
+              "S": "g3"
+            },
+            "accentColor": {
+              "S": "teal"
+            }
+          }
+        }
+      ]
+    },
+    "catalogVersion": {
+      "S": "2026.06.05"
+    }
+  }
+]

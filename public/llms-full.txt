@@ -1,0 +1,76 @@
+# Droppurity Technical Reference Manual (Full Specifications)
+
+This is the full-length technical reference for Droppurity's frontend layout, serverless microservice codebase, IoT ESP32 telemetry structures, and database keys.
+
+---
+
+## 🏛️ Comprehensive Backend Microservice Schemas
+
+The backend uses decoupled Node.js modules running on AWS Lambda. All persistence is managed on a DynamoDB table `droppurity-orders`.
+
+### 1. Database Table Index Design (DynamoDB Single-Table Layout)
+
+| Entity Type | Partition Key (PK) | Attributes | Description |
+|---|---|---|---|
+| **User Profile** | `USER#<userId>` | `name`, `phone`, `email`, `createdAt`, `sessionToken` | Holds client contact data and active session status. |
+| **Order/Billing** | `ORDER#<orderId>` | `userId`, `amount`, `paymentGateway`, `status`, `purifierModel` | Invoices and transactional statuses. |
+| **IoT Device** | `DEVICE#<deviceId>` | `tdsRaw`, `tdsFiltered`, `pH`, `filterLife`, `lastSync` | Telemetry logs synced from ESP32 kitchen hardware. |
+| **OTP Auth State** | `OTP#<phone>` | `otpCode`, `expiresAt`, `attemptsCount` | Handshake states for WhatsApp delivery verification. |
+
+---
+
+## 🔌 API Gateway REST Routing Table
+
+All services resolve regional requests through `https://api.droppurity.in`.
+
+### Authentication Routes
+* `POST /auth/otp/send`
+  * **Payload**: `{ "phone": "91XXXXXXXXXX" }`
+  * **Behavior**: Validates local Indian phone codes, records a 6-digit random code, and sends a WhatsApp verification template.
+* `POST /auth/otp/verify`
+  * **Payload**: `{ "phone": "91XXXXXXXXXX", "code": "123456" }`
+  * **Response**: `{ "token": "JWT_TOKEN_HERE", "user": { ... } }`
+* `POST /auth/google`
+  * **Payload**: `{ "credential": "GOOGLE_ID_TOKEN" }`
+  * **Behavior**: Validates integrity of Google accounts client side and logs the user in.
+
+### Catalog Management Routes
+* `GET /catalog`
+  * **Behavior**: Public endpoint returning product and subscription price grids.
+* `POST /catalog`
+  * **Headers**: `Authorization: Bearer <ADMIN_JWT>`
+  * **Payload**: `{ "models": [ { "id": "ro-smart", "price": 6999, ... } ] }`
+
+### Transaction & Billing Routes
+* `POST /order`
+  * **Payload**: `{ "modelId": "ro-alkaline", "tenure": "yearly", "gateway": "cashfree" }`
+  * **Behavior**: Computes secure gateway fees, generates transaction reference orders inside Cashfree/Razorpay, and returns payment tokens.
+* `POST /verify`
+  * **Payload**: `{ "orderId": "ORD_1001", "paymentId": "pay_548902", "signature": "SHA_SIG" }`
+  * **Behavior**: Checks matching payload tags against payment gateway credentials.
+
+### IoT Telemetry Routes
+* `POST /device/sync`
+  * **Payload**: `{ "deviceId": "ESP32_01A", "tdsIn": 450, "tdsOut": 15, "pH": 8.1, "sig": "HMAC" }`
+  * **Behavior**: Records water purity diagnostics. If the system is locked or deactivated due to billing status, returns control flags to toggle off the ESP32 relays.
+
+---
+
+## 💻 Frontend Client Component Structure
+
+The Next.js client renders dynamic pages optimized with the following key files:
+
+### 1. Homepage & Simulator Router (`src/app/page.tsx`)
+* Implements a full smart home purifier interface using Framer Motion animations.
+* Live states handle TDS PPM reductions (from raw 380 PPM to pure 12 PPM) and pH balancing simulations.
+* Integrated leads, referrals, and newsletter subscribers handlers.
+
+### 2. Location SEO Engine (`src/app/[city]/page.tsx` & `src/components/droppurity/CitySEOContent.tsx`)
+* Generates localized content for key cities like Bengaluru, Mumbai, Delhi, and Noida.
+* Auto-resolves locality slugs (`/bengaluru/koramangala`, etc.) using static configs.
+* Declares structured schema (JSON-LD) for LocalBusiness to boost Google, Bing, and LLM search discoverability.
+
+### 3. Client Side Config Data (`src/config/`)
+* `cityData.ts`: Defines water quality conditions, regional descriptions, and images.
+* `localityData.ts`: Holds locality slugs for micro-target search indexes.
+* `blogData.ts`: Static blog articles formatted for easy parsing.

@@ -1,0 +1,335 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 100% 98%; /* Very light blue */
+    --foreground: 220 30% 25%; /* Dark, desaturated blue */
+
+    --card: 0 0% 100%; /* White */
+    --card-foreground: 220 30% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 25%;
+
+    --primary: 210 90% 55%; /* Vibrant blue */
+    --primary-foreground: 0 0% 100%; 
+
+    --secondary: 210 60% 90%; /* Lighter blue */
+    --secondary-foreground: 210 50% 30%;
+
+    --muted: 210 40% 92%;
+    --muted-foreground: 210 20% 55%;
+
+    --accent: 210 90% 55%; /* Vibrant blue, same as primary */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 94%;
+    --ring: 210 90% 55%; /* Vibrant blue for focus rings */
+
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    
+    --radius: 0.75rem; /* More rounded corners */
+
+    /* Dynamic accent colors */
+    --dynamic-accent-hsl-values: 210 90% 55%; /* Default to primary blue HSL values */
+    --dynamic-accent-foreground-hsl-values: 0 0% 100%;
+    --light-dynamic-accent-bg-hsl-values: 210 90% 88%; /* Default light blue for unselected bg - Adjusted for more distinct blue */
+
+
+    /* Gradient variables for dynamic accent */
+    --gradient-start-hsl-values: 210 90% 55%; /* Default to current dynamic accent */
+    --gradient-end-hsl-values: 210 90% 45%; /* Darker shade of default blue */
+
+    --dynamic-accent: hsl(var(--dynamic-accent-hsl-values));
+    --dynamic-accent-foreground: hsl(var(--dynamic-accent-foreground-hsl-values));
+    --light-dynamic-accent-bg: hsl(var(--light-dynamic-accent-bg-hsl-values));
+    --gradient-start: hsl(var(--gradient-start-hsl-values));
+    --gradient-end: hsl(var(--gradient-end-hsl-values));
+  }
+
+  .dark {
+    --background: 220 30% 10%; 
+    --foreground: 210 40% 96%;
+
+    --card: 220 30% 15%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 220 30% 15%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 210 90% 60%;
+    --primary-foreground: 220 30% 5%;
+
+    --secondary: 210 50% 25%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 210 30% 22%;
+    --muted-foreground: 210 30% 65%;
+
+    --accent: 210 90% 60%;
+    --accent-foreground: 220 30% 5%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 30% 30%;
+    --input: 210 30% 30%;
+    --ring: 210 90% 60%;
+
+    --dynamic-accent-hsl-values: 210 90% 60%;
+    --dynamic-accent-foreground-hsl-values: 220 30% 5%;
+    --light-dynamic-accent-bg-hsl-values: 210 80% 22%; /* Darker light blue for dark mode - Adjusted for more distinct blue */
+
+
+    /* Gradient variables for dynamic accent in dark mode */
+    --gradient-start-hsl-values: 210 90% 60%; /* Default to current dynamic accent in dark mode */
+    --gradient-end-hsl-values: 210 90% 50%; /* Darker shade of default blue in dark mode */
+  }
+
+  .theme-blue { /* Explicitly define blue theme variables */
+    --dynamic-accent-hsl-values: 210 90% 55%;
+    --dynamic-accent-foreground-hsl-values: 0 0% 100%;
+    --light-dynamic-accent-bg-hsl-values: 210 90% 88%;
+    --gradient-start-hsl-values: 210 90% 55%;
+    --gradient-end-hsl-values: 210 90% 45%;
+  }
+
+  .dark .theme-blue { /* Dark mode for explicit blue theme */
+    --dynamic-accent-hsl-values: 210 90% 60%;
+    --dynamic-accent-foreground-hsl-values: 220 30% 5%;
+    --light-dynamic-accent-bg-hsl-values: 210 80% 22%;
+    --gradient-start-hsl-values: 210 90% 60%;
+    --gradient-end-hsl-values: 210 90% 50%;
+  }
+
+  .theme-teal {
+    --dynamic-accent-hsl-values: 170 60% 45%;
+    --dynamic-accent-foreground-hsl-values: 0 0% 100%;
+    --light-dynamic-accent-bg-hsl-values: 170 60% 92%; /* Light Teal */
+    --gradient-start-hsl-values: 170 60% 45%; /* Teal */
+    --gradient-end-hsl-values: 170 60% 35%; /* Darker Teal */
+  }
+
+  .dark .theme-teal {
+    --dynamic-accent-hsl-values: 170 60% 50%;
+    --dynamic-accent-foreground-hsl-values: 200 100% 5%;
+    --light-dynamic-accent-bg-hsl-values: 170 60% 18%; /* Darker light teal for dark mode */
+    --gradient-start-hsl-values: 170 60% 50%; 
+    --gradient-end-hsl-values: 170 60% 40%; 
+  }
+
+  .theme-copper {
+    --dynamic-accent-hsl-values: 30 70% 50%; 
+    --dynamic-accent-foreground-hsl-values: 0 0% 100%;
+    --light-dynamic-accent-bg-hsl-values: 30 70% 92%; /* Light Copper */
+    --gradient-start-hsl-values: 30 70% 50%; /* Copper */
+    --gradient-end-hsl-values: 30 70% 40%; /* Darker Copper */
+  }
+
+  .dark .theme-copper {
+    --dynamic-accent-hsl-values: 30 70% 55%;
+    --dynamic-accent-foreground-hsl-values: 20 100% 5%;
+    --light-dynamic-accent-bg-hsl-values: 30 70% 18%; /* Darker light copper for dark mode */
+    --gradient-start-hsl-values: 30 70% 55%;
+    --gradient-end-hsl-values: 30 70% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+/* Premium shine animation for Show Plans button */
+@keyframes btn-shine-sweep {
+  0% { transform: translateX(-100%); }
+  50%, 100% { transform: translateX(300%); }
+}
+
+.btn-show-plans {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-show-plans::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0.25),
+    rgba(255, 255, 255, 0.12),
+    transparent
+  );
+  animation: btn-shine-sweep 3.5s ease-in-out infinite;
+  pointer-events: none;
+  will-change: transform;
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-slate-200/80 dark:bg-white/5 dark:border-white/10 rounded-2xl;
+  }
+  
+  .glow-blue {
+    @apply shadow-[0_0_20px_rgba(59,130,246,0.15)] dark:shadow-[0_0_20px_rgba(59,130,246,0.5)];
+  }
+  
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-br from-slate-950 via-slate-800 to-blue-600 dark:from-white dark:via-white dark:to-blue-500;
+  }
+
+  .nav-blur {
+    @apply backdrop-blur-md bg-white/80 border-b border-slate-200/80 dark:bg-black/40 dark:border-white/5;
+  }
+}
+
+/* 
+  Modern CSS :has-based rule to instantly hide global layout header and footer 
+  on specific pages before/during React hydration to prevent visual flashing.
+*/
+body:has(.buy-page-container) header,
+body:has(.buy-page-container) footer {
+  display: none !important;
+}
+
+body:has(.plans-page-container) header {
+  display: none !important;
+}
+
+body:has(.gateway-page-container) header,
+body:has(.gateway-page-container) footer {
+  display: none !important;
+}
+
+/* Custom premium micro-interaction keyframes for emojis */
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-8deg) scale(1.12); }
+  50% { transform: rotate(8deg) scale(1.12); }
+}
+.animate-wiggle {
+  animation: wiggle 0.4s ease-in-out infinite;
+}
+
+@keyframes pivot {
+  0%, 100% { transform: rotate(0deg) scale(1.12); }
+  50% { transform: rotate(-22deg) scale(1.12); }
+}
+.animate-pivot {
+  animation: pivot 0.5s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1.1); }
+  25% { transform: scale(1.22); }
+  40% { transform: scale(1.1); }
+  60% { transform: scale(1.26); }
+  80% { transform: scale(1.1); }
+}
+.animate-heartbeat {
+  animation: heartbeat 1s ease-in-out infinite;
+}
+
+@keyframes spin-slow {
+  0% { transform: rotate(0deg) scale(1.12); }
+  100% { transform: rotate(360deg) scale(1.12); }
+}
+.animate-spin-slow {
+  animation: spin-slow 5s linear infinite;
+}
+
+/* Premium Navigation Live Animations */
+@keyframes badge-live-pulse {
+  0%, 100% {
+    transform: translate(-50%, 0) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -2px) scale(1.08);
+  }
+}
+.animate-badge-live {
+  animation: badge-live-pulse 1.6s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+  will-change: transform;
+}
+
+@keyframes btn-live-glow {
+  0%, 100% {
+    opacity: 0.92;
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+}
+.animate-btn-live-glow {
+  animation: btn-live-glow 2.4s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes logo-float {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-2.5px) scale(1.015);
+  }
+}
+.animate-logo-float {
+  animation: logo-float 4.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.logo-hover-effect {
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.logo-hover-effect:hover {
+  transform: translateY(-3.5px) scale(1.07) rotate(1deg) !important;
+  animation-play-state: paused;
+}
+.logo-hover-effect:active {
+  transform: translateY(-1px) scale(0.96) !important;
+}
+
+/* Premium Price Heartbeat Animation */
+@keyframes price-heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.07);
+  }
+}
+.animate-price-beat {
+  display: inline-block;
+  animation: price-heartbeat 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  transform-origin: center;
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-font-smoothing: subpixel-antialiased;
+}
+
+
+
+
+
